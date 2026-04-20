@@ -1,0 +1,579 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "fullname": "Admin User",
+      "email": "admin@wasteseg.com",
+      "password": "admin123",
+      "role": "admin",
+      "points": 0,
+      "totalPickups": 0,
+      "co2Saved": 0,
+      "isActive": true,
+      "phone": "+1 234 567 8900",
+      "address": "123 Admin Street, Eco City",
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "lastLogin": "2024-03-20T10:30:00.000Z"
+    },
+    {
+      "id": 2,
+      "fullname": "John Doe",
+      "email": "john@example.com",
+      "password": "user123",
+      "role": "user",
+      "points": 1250,
+      "totalPickups": 8,
+      "co2Saved": 42.5,
+      "isActive": true,
+      "phone": "+1 234 567 8901",
+      "address": "123 Main St, Cityville, 12345",
+      "createdAt": "2024-01-15T00:00:00.000Z",
+      "lastLogin": "2024-03-19T14:20:00.000Z"
+    },
+    {
+      "id": 3,
+      "fullname": "Jane Smith",
+      "email": "jane@example.com",
+      "password": "user123",
+      "role": "user",
+      "points": 680,
+      "totalPickups": 4,
+      "co2Saved": 22.5,
+      "isActive": true,
+      "phone": "+1 234 567 8902",
+      "address": "456 Oak Ave, Townsburg, 67890",
+      "createdAt": "2024-02-01T00:00:00.000Z",
+      "lastLogin": "2024-03-18T09:15:00.000Z"
+    },
+    {
+      "id": 4,
+      "fullname": "Michael Brown",
+      "email": "michael@example.com",
+      "password": "user123",
+      "role": "user",
+      "points": 320,
+      "totalPickups": 2,
+      "co2Saved": 10,
+      "isActive": true,
+      "phone": "+1 234 567 8903",
+      "address": "789 Pine Rd, Greenfield, 11223",
+      "createdAt": "2024-02-15T00:00:00.000Z",
+      "lastLogin": "2024-03-17T16:45:00.000Z"
+    },
+    {
+      "id": 5,
+      "fullname": "Sarah Wilson",
+      "email": "sarah@example.com",
+      "password": "user123",
+      "role": "user",
+      "points": 450,
+      "totalPickups": 3,
+      "co2Saved": 18.5,
+      "isActive": true,
+      "phone": "+1 234 567 8904",
+      "address": "321 Elm Blvd, Eco Village, 33445",
+      "createdAt": "2024-03-01T00:00:00.000Z",
+      "lastLogin": "2024-03-20T11:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "fullname": "David Lee",
+      "email": "david@example.com",
+      "password": "user123",
+      "role": "user",
+      "points": 890,
+      "totalPickups": 6,
+      "co2Saved": 31,
+      "isActive": true,
+      "phone": "+1 234 567 8905",
+      "address": "654 Cedar Ln, Recycle City, 55667",
+      "createdAt": "2024-01-20T00:00:00.000Z",
+      "lastLogin": "2024-03-18T13:30:00.000Z"
+    }
+  ],
+  "pickups": [
+    {
+      "id": 1001,
+      "userId": 2,
+      "userName": "John Doe",
+      "pickupDate": "2024-03-15",
+      "pickupTime": "09:00-11:00",
+      "wasteType": "organic",
+      "quantity": 5,
+      "address": "123 Main St, Cityville, 12345",
+      "specialInstructions": "Leave at back door",
+      "status": "completed",
+      "createdAt": "2024-03-10T10:00:00.000Z",
+      "completedAt": "2024-03-15T10:30:00.000Z"
+    },
+    {
+      "id": 1002,
+      "userId": 2,
+      "userName": "John Doe",
+      "pickupDate": "2024-03-20",
+      "pickupTime": "14:00-16:00",
+      "wasteType": "recyclable",
+      "quantity": 3,
+      "address": "123 Main St, Cityville, 12345",
+      "specialInstructions": "",
+      "status": "pending",
+      "createdAt": "2024-03-18T09:30:00.000Z"
+    },
+    {
+      "id": 1003,
+      "userId": 3,
+      "userName": "Jane Smith",
+      "pickupDate": "2024-03-18",
+      "pickupTime": "11:00-13:00",
+      "wasteType": "mixed",
+      "quantity": 7,
+      "address": "456 Oak Ave, Townsburg, 67890",
+      "specialInstructions": "Call upon arrival",
+      "status": "assigned",
+      "createdAt": "2024-03-16T14:20:00.000Z"
+    },
+    {
+      "id": 1004,
+      "userId": 2,
+      "userName": "John Doe",
+      "pickupDate": "2024-03-10",
+      "pickupTime": "09:00-11:00",
+      "wasteType": "hazardous",
+      "quantity": 2,
+      "address": "123 Main St, Cityville, 12345",
+      "specialInstructions": "Handle with care - contains batteries",
+      "status": "completed",
+      "createdAt": "2024-03-05T11:00:00.000Z",
+      "completedAt": "2024-03-10T09:45:00.000Z"
+    },
+    {
+      "id": 1005,
+      "userId": 4,
+      "userName": "Michael Brown",
+      "pickupDate": "2024-03-22",
+      "pickupTime": "09:00-11:00",
+      "wasteType": "organic",
+      "quantity": 4,
+      "address": "789 Pine Rd, Greenfield, 11223",
+      "specialInstructions": "Gate code: 1234",
+      "status": "pending",
+      "createdAt": "2024-03-19T15:30:00.000Z"
+    },
+    {
+      "id": 1006,
+      "userId": 5,
+      "userName": "Sarah Wilson",
+      "pickupDate": "2024-03-21",
+      "pickupTime": "14:00-16:00",
+      "wasteType": "recyclable",
+      "quantity": 6,
+      "address": "321 Elm Blvd, Eco Village, 33445",
+      "specialInstructions": "Ring doorbell",
+      "status": "assigned",
+      "createdAt": "2024-03-17T12:00:00.000Z"
+    },
+    {
+      "id": 1007,
+      "userId": 6,
+      "userName": "David Lee",
+      "pickupDate": "2024-03-19",
+      "pickupTime": "11:00-13:00",
+      "wasteType": "organic",
+      "quantity": 8,
+      "address": "654 Cedar Ln, Recycle City, 55667",
+      "specialInstructions": "",
+      "status": "completed",
+      "createdAt": "2024-03-14T08:45:00.000Z",
+      "completedAt": "2024-03-19T11:15:00.000Z"
+    },
+    {
+      "id": 1008,
+      "userId": 6,
+      "userName": "David Lee",
+      "pickupDate": "2024-03-25",
+      "pickupTime": "09:00-11:00",
+      "wasteType": "mixed",
+      "quantity": 5,
+      "address": "654 Cedar Ln, Recycle City, 55667",
+      "specialInstructions": "Leave on porch",
+      "status": "pending",
+      "createdAt": "2024-03-20T10:15:00.000Z"
+    },
+    {
+      "id": 1009,
+      "userId": 3,
+      "userName": "Jane Smith",
+      "pickupDate": "2024-03-12",
+      "pickupTime": "14:00-16:00",
+      "wasteType": "recyclable",
+      "quantity": 4,
+      "address": "456 Oak Ave, Townsburg, 67890",
+      "specialInstructions": "",
+      "status": "completed",
+      "createdAt": "2024-03-08T13:20:00.000Z",
+      "completedAt": "2024-03-12T14:30:00.000Z"
+    },
+    {
+      "id": 1010,
+      "userId": 5,
+      "userName": "Sarah Wilson",
+      "pickupDate": "2024-03-15",
+      "pickupTime": "09:00-11:00",
+      "wasteType": "hazardous",
+      "quantity": 1.5,
+      "address": "321 Elm Blvd, Eco Village, 33445",
+      "specialInstructions": "Contains old paint cans",
+      "status": "completed",
+      "createdAt": "2024-03-10T16:00:00.000Z",
+      "completedAt": "2024-03-15T09:30:00.000Z"
+    }
+  ],
+  "issues": [
+    {
+      "id": 2001,
+      "userId": 2,
+      "userName": "John Doe",
+      "issueType": "missed-pickup",
+      "description": "The pickup was scheduled for March 15 but no one showed up. I waited from 9 AM to 11 AM as scheduled.",
+      "priority": "high",
+      "status": "resolved",
+      "adminResponse": "We apologize for the inconvenience. Your pickup has been rescheduled for tomorrow at the same time. A $10 credit has been added to your account.",
+      "createdAt": "2024-03-15T16:00:00.000Z",
+      "resolvedAt": "2024-03-16T09:00:00.000Z"
+    },
+    {
+      "id": 2002,
+      "userId": 3,
+      "userName": "Jane Smith",
+      "issueType": "damaged-bin",
+      "description": "The recycling bin was damaged during pickup. The lid is cracked and the wheels are broken.",
+      "priority": "medium",
+      "status": "in-progress",
+      "adminResponse": "We will send a replacement bin within 2 business days. We apologize for the inconvenience.",
+      "createdAt": "2024-03-17T10:30:00.000Z"
+    },
+    {
+      "id": 2003,
+      "userId": 4,
+      "userName": "Michael Brown",
+      "issueType": "late-pickup",
+      "description": "Pickup was scheduled for 9-11 AM but arrived at 2 PM. This has happened twice now.",
+      "priority": "medium",
+      "status": "open",
+      "adminResponse": null,
+      "createdAt": "2024-03-18T14:00:00.000Z"
+    },
+    {
+      "id": 2004,
+      "userId": 6,
+      "userName": "David Lee",
+      "issueType": "incorrect-segregation",
+      "description": "The collector put organic waste in the recycling bin, contaminating all the recyclables.",
+      "priority": "high",
+      "status": "in-progress",
+      "adminResponse": "We are investigating this issue and will provide additional training to the collection team.",
+      "createdAt": "2024-03-19T11:30:00.000Z"
+    },
+    {
+      "id": 2005,
+      "userId": 5,
+      "userName": "Sarah Wilson",
+      "issueType": "billing",
+      "description": "I was charged $9.99 for the Pro plan but I signed up for the Basic free plan.",
+      "priority": "urgent",
+      "status": "open",
+      "adminResponse": null,
+      "createdAt": "2024-03-20T09:00:00.000Z"
+    }
+  ],
+  "redeemedRewards": [
+    {
+      "id": 3001,
+      "userId": 2,
+      "rewardType": "tree",
+      "rewardName": "Tree Plantation",
+      "pointsCost": 500,
+      "redeemedAt": "2024-03-01T12:00:00.000Z",
+      "status": "fulfilled",
+      "fulfilledAt": "2024-03-05T10:00:00.000Z"
+    },
+    {
+      "id": 3002,
+      "userId": 2,
+      "rewardType": "bag",
+      "rewardName": "Eco-friendly Bag",
+      "pointsCost": 1000,
+      "redeemedAt": "2024-03-15T14:30:00.000Z",
+      "status": "shipped",
+      "trackingNumber": "TRK123456789"
+    },
+    {
+      "id": 3003,
+      "userId": 6,
+      "rewardType": "voucher",
+      "rewardName": "Gift Voucher",
+      "pointsCost": 2000,
+      "redeemedAt": "2024-03-10T11:00:00.000Z",
+      "status": "fulfilled",
+      "voucherCode": "GIFT2024-ABC123",
+      "fulfilledAt": "2024-03-12T09:00:00.000Z"
+    }
+  ],
+  "contactMessages": [
+    {
+      "id": 4001,
+      "userId": 3,
+      "userName": "Jane Smith",
+      "subject": "general",
+      "message": "I would like to know more about the composting program. Do you offer workshops?",
+      "priority": "low",
+      "status": "resolved",
+      "adminResponse": "Yes, we offer monthly composting workshops. The next one is on April 5th at 2 PM.",
+      "createdAt": "2024-03-14T09:00:00.000Z",
+      "resolvedAt": "2024-03-15T10:00:00.000Z"
+    },
+    {
+      "id": 4002,
+      "userId": 4,
+      "userName": "Michael Brown",
+      "subject": "technical",
+      "message": "The mobile app keeps crashing when I try to schedule a pickup. I'm using Android version 13.",
+      "priority": "high",
+      "status": "in-progress",
+      "adminResponse": "Thank you for reporting this. Our technical team is investigating the issue.",
+      "createdAt": "2024-03-16T13:00:00.000Z"
+    },
+    {
+      "id": 4003,
+      "userId": 5,
+      "userName": "Sarah Wilson",
+      "subject": "feedback",
+      "message": "Love the service! The rewards program is amazing. Would love to see more eco-friendly products available.",
+      "priority": "low",
+      "status": "resolved",
+      "adminResponse": "Thank you for your feedback! We're adding new rewards next month based on user suggestions.",
+      "createdAt": "2024-03-18T15:30:00.000Z",
+      "resolvedAt": "2024-03-19T11:00:00.000Z"
+    }
+  ],
+  "rewardsCatalog": [
+    {
+      "id": "tree",
+      "name": "Tree Plantation",
+      "description": "Plant a tree in your name and help fight climate change",
+      "pointsCost": 500,
+      "icon": "fas fa-tree",
+      "category": "environmental",
+      "available": true,
+      "stock": 999
+    },
+    {
+      "id": "bag",
+      "name": "Eco-friendly Bag",
+      "description": "Reusable shopping bag made from recycled materials",
+      "pointsCost": 1000,
+      "icon": "fas fa-shopping-bag",
+      "category": "merchandise",
+      "available": true,
+      "stock": 500
+    },
+    {
+      "id": "bottle",
+      "name": "Water Bottle",
+      "description": "Stainless steel water bottle - BPA free",
+      "pointsCost": 1500,
+      "icon": "fas fa-tint",
+      "category": "merchandise",
+      "available": true,
+      "stock": 300
+    },
+    {
+      "id": "voucher",
+      "name": "Gift Voucher",
+      "description": "$10 gift voucher for partner stores",
+      "pointsCost": 2000,
+      "icon": "fas fa-gift-card",
+      "category": "voucher",
+      "available": true,
+      "stock": 1000
+    },
+    {
+      "id": "compost",
+      "name": "Compost Bin",
+      "description": "Home composting kit for organic waste",
+      "pointsCost": 2500,
+      "icon": "fas fa-seedling",
+      "category": "home",
+      "available": true,
+      "stock": 100
+    },
+    {
+      "id": "workshop",
+      "name": "Sustainability Workshop",
+      "description": "Free entry to online sustainability workshop",
+      "pointsCost": 3000,
+      "icon": "fas fa-chalkboard-user",
+      "category": "education",
+      "available": true,
+      "stock": 200
+    },
+    {
+      "id": "mug",
+      "name": "Eco Mug",
+      "description": "Reusable coffee mug made from bamboo",
+      "pointsCost": 800,
+      "icon": "fas fa-mug-hot",
+      "category": "merchandise",
+      "available": true,
+      "stock": 250
+    },
+    {
+      "id": "notebook",
+      "name": "Recycled Notebook",
+      "description": "Notebook made from 100% recycled paper",
+      "pointsCost": 400,
+      "icon": "fas fa-book",
+      "category": "stationery",
+      "available": true,
+      "stock": 400
+    }
+  ],
+  "userActivities": [
+    {
+      "id": 5001,
+      "userId": 2,
+      "action": "login",
+      "timestamp": "2024-03-20T09:00:00.000Z",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+    },
+    {
+      "id": 5002,
+      "userId": 2,
+      "action": "pickup_scheduled",
+      "timestamp": "2024-03-18T09:30:00.000Z",
+      "details": "Pickup ID: 1002"
+    },
+    {
+      "id": 5003,
+      "userId": 3,
+      "action": "login",
+      "timestamp": "2024-03-18T08:00:00.000Z",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_0)"
+    },
+    {
+      "id": 5004,
+      "userId": 3,
+      "action": "issue_reported",
+      "timestamp": "2024-03-17T10:30:00.000Z",
+      "details": "Issue ID: 2002"
+    },
+    {
+      "id": 5005,
+      "userId": 2,
+      "action": "reward_redeemed",
+      "timestamp": "2024-03-15T14:30:00.000Z",
+      "details": "Reward: Eco-friendly Bag"
+    },
+    {
+      "id": 5006,
+      "userId": 1,
+      "action": "login",
+      "timestamp": "2024-03-20T10:30:00.000Z",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)"
+    }
+  ],
+  "siteSettings": {
+    "siteName": "WasteSeg",
+    "siteEmail": "info@wasteseg.com",
+    "supportEmail": "support@wasteseg.com",
+    "contactPhone": "+1 234 567 8900",
+    "address": "123 Green Street, Eco City, 12345",
+    "operatingHours": {
+      "weekday": "9:00 AM - 8:00 PM",
+      "saturday": "10:00 AM - 6:00 PM",
+      "sunday": "10:00 AM - 4:00 PM"
+    },
+    "pointsPerKg": 10,
+    "co2PerKg": 0.5,
+    "maxPickupQuantity": 50,
+    "minPickupQuantity": 0.1,
+    "pickupLeadDays": 1,
+    "maintenanceMode": false,
+    "lastUpdated": "2024-03-20T00:00:00.000Z"
+  },
+  "newsletterSubscribers": [
+    "john@example.com",
+    "jane@example.com",
+    "michael@example.com",
+    "sarah@example.com"
+  ],
+  "failedLoginAttempts": [
+    {
+      "email": "wrong@example.com",
+      "timestamp": "2024-03-19T15:00:00.000Z",
+      "ip": "192.168.1.1"
+    },
+    {
+      "email": "test@example.com",
+      "timestamp": "2024-03-18T12:00:00.000Z",
+      "ip": "192.168.1.2"
+    }
+  ],
+  "analytics": {
+    "dailyStats": [
+      {
+        "date": "2024-03-15",
+        "pickups": 5,
+        "newUsers": 1,
+        "rewardsRedeemed": 1
+      },
+      {
+        "date": "2024-03-16",
+        "pickups": 3,
+        "newUsers": 0,
+        "rewardsRedeemed": 0
+      },
+      {
+        "date": "2024-03-17",
+        "pickups": 4,
+        "newUsers": 0,
+        "rewardsRedeemed": 0
+      },
+      {
+        "date": "2024-03-18",
+        "pickups": 6,
+        "newUsers": 0,
+        "rewardsRedeemed": 1
+      },
+      {
+        "date": "2024-03-19",
+        "pickups": 7,
+        "newUsers": 0,
+        "rewardsRedeemed": 0
+      },
+      {
+        "date": "2024-03-20",
+        "pickups": 4,
+        "newUsers": 0,
+        "rewardsRedeemed": 0
+      }
+    ],
+    "monthlyStats": {
+      "january": {
+        "pickups": 25,
+        "newUsers": 12,
+        "rewardsRedeemed": 3
+      },
+      "february": {
+        "pickups": 32,
+        "newUsers": 8,
+        "rewardsRedeemed": 5
+      },
+      "march": {
+        "pickups": 28,
+        "newUsers": 5,
+        "rewardsRedeemed": 4
+      }
+    }
+  }
+}
